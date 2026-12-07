@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000";
+const API_URL = "https://do-to-curd-server-9hvi.vercel.app";
 
 export const loginUser = async (data) => {
   const res = await fetch(`${API_URL}/auth/login`, {
