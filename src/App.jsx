@@ -9,7 +9,7 @@ import About from "./pages/about";
 import Notfound from "./pages/notfound";
 import PrivateRoute from "./components/privateroute";
 import { useContext } from "react";
-import { AuthContext } from "./authcontext";
+import { AuthContext } from "./context/authcontext";
 
 function App() {
   const { user } = useContext(AuthContext);
