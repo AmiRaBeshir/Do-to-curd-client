@@ -1,6 +1,6 @@
-import TaskForm from "../components/TaskForm";
+import TaskForm from "../components/taskform";
 import TaskList from "../components/tasklist";
-import useTasks from "../hooks/useTask";
+import useTasks from "../hooks/usetask";
 const Tasks = () => {
   const {
     task,
